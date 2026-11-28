@@ -13,7 +13,7 @@ https://liamhales.dev
 
 To get up and running with local development you must follow all the steps in the below sections.
 
-> ⚠️ _**WARNING** —  You must be running macOS or Linux_
+> ⚠️ _**WARNING** — You must be running macOS or Linux_
 
 ## Install Node.js
 

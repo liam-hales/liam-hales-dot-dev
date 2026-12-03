@@ -1,15 +1,13 @@
-import { FunctionComponent, ReactElement, ReactNode } from 'react';
-import { Menu as HeadlessMenu, MenuButton, MenuItems } from '@headlessui/react';
+import { Fragment, FunctionComponent, ReactElement, ReactNode } from 'react';
+import { Menu as HeadlessMenu, MenuButton, MenuItems, MenuItemsProps } from '@headlessui/react';
 import { BaseProps } from '../../types';
 
 /**
  * The `Menu` component props
- *
- * - Generic type `P` for the `button` component props
  */
-interface Props<P extends object> extends BaseProps {
-  readonly button: FunctionComponent<P>;
-  readonly buttonProps: P;
+interface Props extends BaseProps {
+  readonly anchor?: MenuItemsProps['anchor'];
+  readonly button: ReactElement;
   readonly children: ReactNode;
 }
 
@@ -20,17 +18,16 @@ interface Props<P extends object> extends BaseProps {
  * @param props The component props
  * @returns The `Menu` component
  */
-const Menu = <P extends object>({ className, button, buttonProps, children }: Props<P>): ReactElement<Props<P>> => {
+const Menu: FunctionComponent<Props> = ({ className, anchor = 'top start', button, children }): ReactElement<Props> => {
   return (
     <HeadlessMenu>
-      <MenuButton
-        as={button}
-        {...buttonProps}
-      />
+      <MenuButton as={Fragment}>
+        {button}
+      </MenuButton>
       <MenuItems
         className={`${className ?? ''} flex flex-col items-start gap-y-3 border border-solid border-outline bg-base rounded-xl [--anchor-gap:8px] p-2 no-scrollbar shadow-sm transition ease-out duration-100 data-closed:translate-y-2 data-closed:opacity-0`}
         transition={true}
-        anchor="top start"
+        anchor={anchor}
       >
         {children}
       </MenuItems>

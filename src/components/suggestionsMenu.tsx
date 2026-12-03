@@ -22,11 +22,12 @@ const SuggestionsMenu: FunctionComponent<Props> = ({ onSelect }): ReactElement<P
   return (
     <Menu
       className="outline-none"
-      button={ChatAction}
-      buttonProps={{
-        text: 'Suggestions',
-        icon: 'lightbulb',
-      }}
+      button={(
+        <ChatAction
+          text="Suggestions"
+          icon="lightbulb"
+        />
+      )}
     >
       <div className="flex flex-row items-center gap-x-2 pl-3 pt-2">
         <p className="text-content-secondary text-sm">
@@ -39,7 +40,7 @@ const SuggestionsMenu: FunctionComponent<Props> = ({ onSelect }): ReactElement<P
             return (
               <MenuItem key={`suggestion-menu-item-${index}`}>
                 <button
-                  className="w-full flex flex-col items-start px-3 py-2 text-content-primary hover:bg-hover rounded-lg cursor-pointer hover-lift"
+                  className="w-full flex flex-col items-start px-3 py-2 text-content-primary hover:bg-hover data-focus:bg-hover rounded-lg cursor-pointer hover-lift"
                   onClick={() => onSelect(suggestion)}
                 >
                   {suggestion}

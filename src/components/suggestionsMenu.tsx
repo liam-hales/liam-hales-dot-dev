@@ -18,10 +18,10 @@ interface Props extends BaseProps {
  * @param props The component props
  * @returns The `SuggestionsMenu` component
  */
-const SuggestionsMenu: FunctionComponent<Props> = ({ onSelect }): ReactElement<Props> => {
+const SuggestionsMenu: FunctionComponent<Props> = ({ className, onSelect }): ReactElement<Props> => {
   return (
     <Menu
-      className="outline-none"
+      className={`${className ?? ''} outline-none`}
       button={(
         <ChatAction
           text="Suggestions"

@@ -1,10 +1,10 @@
 'use client';
 
 import { FunctionComponent, ReactElement, useMemo, useState } from 'react';
-import { WelcomePhoto } from './';
-import { suggestions } from '../constants';
+import { WelcomePhoto } from '../';
+import { suggestions } from '../../constants';
 import { CircleSmall, ChevronLeft, ChevronRight } from 'lucide-react';
-import { BaseProps } from '../types';
+import { BaseProps } from '../../types';
 import { useMediaQuery } from 'usehooks-ts';
 
 /**

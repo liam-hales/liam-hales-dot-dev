@@ -1,6 +1,6 @@
 import { FunctionComponent, ReactElement } from 'react';
-import { Logo } from './';
-import { BaseProps } from '../types';
+import { Logo } from '../';
+import { BaseProps } from '../../types';
 import Image from 'next/image';
 
 /**

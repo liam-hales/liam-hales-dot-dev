@@ -45,9 +45,13 @@ languages, tools and technologies he has worked with, grouped by area:
 - NestJS — https://nestjs.com
 - Tailwind CSS — https://tailwindcss.com
 - Jest — https://jestjs.io
+- Vitest — https://vitest.dev
+- SwiftUI — https://developer.apple.com/swiftui
+- TypeORM — https://typeorm.io
 
 ### APIs & Protocols
 
+- REST — https://developer.mozilla.org/en-US/docs/Glossary/REST
 - GraphQL — https://graphql.org
 - MCP — https://modelcontextprotocol.io
 
@@ -79,6 +83,7 @@ languages, tools and technologies he has worked with, grouped by area:
 ### Workflow
 
 - Git — https://git-scm.com
+- Yarn — https://yarnpkg.com
 - Azure DevOps — https://azure.microsoft.com/en-us/products/devops
 - Jira — https://atlassian.com/software/jira
 

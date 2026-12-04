@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getExperience.content.md';
 
 /**
  * The `getExperience` tool used to fetch Liam's experience — a breakdown of his professional career,
@@ -18,12 +18,10 @@ const getExperienceTool = tool({
     > career progression, what he's built, or any certifications he holds.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getExperience` tool
-    return await readContent('getExperience');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

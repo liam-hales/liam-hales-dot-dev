@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getProjects.content.md';
 
 /**
  * The `getProjects` tool used to fetch the projects Liam has built — each with a name,
@@ -18,12 +18,10 @@ const getProjectsTool = tool({
     > what he's built, or to see his work.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read and return the content
-    // for the `getProjects` tool
-    return await readContent('getProjects');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

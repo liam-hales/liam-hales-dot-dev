@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getPersona.content.md';
 
 /**
  * The `getPersona` tool used to fetch the Liam Hales persona — a high-level
@@ -18,12 +18,10 @@ const getPersonaTool = tool({
     > in the persona you're speaking as.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getPersona` tool
-    return await readContent('getPersona');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

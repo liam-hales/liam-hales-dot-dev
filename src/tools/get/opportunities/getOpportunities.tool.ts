@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getOpportunities.content.md';
 
 /**
  * The `getOpportunities` tool used to fetch Liam's stance on new roles — what he values,
@@ -18,12 +18,10 @@ const getOpportunitiesTool = tool({
     > notice period, remote/hybrid, relocation, or anything about hiring him.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getOpportunities` tool
-    return await readContent('getOpportunities');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

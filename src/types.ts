@@ -1,6 +1,6 @@
 import { Ref } from 'react';
 import { InferUIMessageChunk, InferUITools, TextUIPart, ReasoningUIPart, ToolUIPart, UIDataTypes, UIMessage, ModelMessage } from 'ai';
-import { tools } from './tools';
+import type { tools } from './tools';
 
 /**
  * Describes all tools that

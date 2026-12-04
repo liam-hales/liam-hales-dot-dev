@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getSkills.content.md';
 
 /**
  * The `getSkills` tool used to fetch Liam's technical skills — the languages,
@@ -18,12 +18,10 @@ const getSkillsTool = tool({
     > what he works with, or his expertise in a specific technology.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getSkills` tool
-    return await readContent('getSkills');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getContact.content.md';
 
 /**
  * The `getContact` tool used to fetch Liam's contact info — his GitHub,
@@ -18,12 +18,10 @@ const getContactTool = tool({
     > his socials, or for any of his personal details
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getContact` tool
-    return await readContent('getContact');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

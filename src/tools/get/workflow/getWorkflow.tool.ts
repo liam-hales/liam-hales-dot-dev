@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getWorkflow.content.md';
 
 /**
  * The `getWorkflow` tool used to fetch how Liam approaches his day-to-day work as a
@@ -18,12 +18,10 @@ const getWorkflowTool = tool({
     > AI or anything about his ways of working.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getWorkflow` tool
-    return await readContent('getWorkflow');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

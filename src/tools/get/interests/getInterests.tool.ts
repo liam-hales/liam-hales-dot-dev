@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
-import { readContent } from '../../../helpers';
 import dedent from 'dedent';
+import content from './getInterests.content.md';
 
 /**
  * The `getInterests` tool used to fetch Liam's interests and hobbies — what he gets up to
@@ -18,12 +18,10 @@ const getInterestsTool = tool({
     > in his spare time, or what he's into outside of work.
   `,
   inputSchema: z.object({}),
-  execute: async (): Promise<string> => {
-    'use server';
-
-    // Read amd return the content
-    // for the `getInterests` tool
-    return await readContent('getInterests');
+  execute: (): string => {
+    // Return the Markdown
+    // content for the tool
+    return content;
   },
 });
 

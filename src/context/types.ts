@@ -10,6 +10,7 @@ export interface AppState {
   readonly inputValue: string;
   readonly mancMode: boolean;
   readonly messages: Message[];
+  readonly showCvModal: boolean;
 }
 
 /**
@@ -34,10 +35,20 @@ export interface AppActions {
   readonly setMancMode: (value: boolean) => void;
 
   /**
+   * Used to show or hide
+   * the CV modal
+   *
+   * @param value The new show value
+   */
+  readonly setShowCvModal: (value: boolean) => void;
+
+  /**
    * Used to send a message
    * to the AI model
+   *
+   * @param value The message to send instead of the input value
    */
-  readonly sendMessage: () => Promise<void>;
+  readonly sendMessage: (value?: string) => Promise<void>;
 
   /**
    * Used to abort/cancel the

@@ -1,6 +1,7 @@
 'use client';
 
 import { FunctionComponent, ReactElement } from 'react';
+import { FileDown } from 'lucide-react';
 import { Logo, SocialLink, ThemeToggle } from './';
 import { useApp } from '../hooks';
 import { useMediaQuery } from 'usehooks-ts';
@@ -18,7 +19,7 @@ type Props = BaseProps;
  * @returns The `Header` component
  */
 const Header: FunctionComponent<Props> = ({ className }): ReactElement<Props> => {
-  const { environment, messages } = useApp();
+  const { environment, messages, setShowCvModal } = useApp();
 
   const isLargeScreen = useMediaQuery('(min-width: 640px)', {
     initializeWithValue: false,
@@ -41,6 +42,20 @@ const Header: FunctionComponent<Props> = ({ className }): ReactElement<Props> =>
       <div className="flex flex-row items-center gap-x-4">
         <SocialLink platform="github" />
         <SocialLink platform="linkedin" />
+        <div className="block w-px h-5 bg-divider" />
+        <button
+          className="flex flex-row items-center cursor-pointer gap-x-2 bg-surface-mid border border-solid border-outline hover:bg-hover rounded-full px-3 py-1 hover-lift"
+          aria-haspopup="dialog"
+          onClick={() => setShowCvModal(true)}
+        >
+          <FileDown
+            className="text-accent"
+            size={16}
+          />
+          <span className="text-content-primary text-[15px] pt-1">
+            CV
+          </span>
+        </button>
       </div>
     </div>
   );

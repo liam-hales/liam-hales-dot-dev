@@ -11,6 +11,21 @@ export const themes = [
 ] as const;
 
 /**
+ * Defines the formats the
+ * CV can be downloaded in
+ */
+export const cvFormats = [
+  {
+    name: 'PDF',
+    extension: 'pdf',
+  },
+  {
+    name: 'Markdown',
+    extension: 'md',
+  },
+] as const;
+
+/**
  * Defines message suggestions for the user to
  * use if they are not sure what to type
  */

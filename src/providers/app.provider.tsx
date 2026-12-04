@@ -35,6 +35,7 @@ const AppProvider: FunctionComponent<Props> = ({ children }): ReactElement<Props
 
   const [inputValue, setInputValue] = useState<string>('');
   const [mancMode, setMancMode] = useState<boolean>(true);
+  const [showCvModal, setShowCvModal] = useState<boolean>(false);
 
   const [abortController, setAbortController] = useState<AbortController | undefined>();
   const [messages, setMessages] = useState<Message[]>([]);
@@ -48,11 +49,13 @@ const AppProvider: FunctionComponent<Props> = ({ children }): ReactElement<Props
   /**
    * Used to send a message
    * to the AI model
+   *
+   * @param value The message to send instead of the input value
    */
-  const sendMessage = async (): Promise<void> => {
-    // Trim the input and define a new abort
-    // controller for each request
-    const trimmedValue = inputValue.trim();
+  const sendMessage = async (value?: string): Promise<void> => {
+    // Trim the value to send and define a
+    // new abort controller for each request
+    const trimmedValue = (value ?? inputValue).trim();
     const abortController = new AbortController();
 
     const userMessage: Message = {
@@ -66,11 +69,15 @@ const AppProvider: FunctionComponent<Props> = ({ children }): ReactElement<Props
       ],
     };
 
-    setInputValue('');
-    setAbortController(abortController);
+    // Only clear the input if its value is the one being sent,
+    // otherwise any message the user is drafting would be lost
+    if (value == null) {
+      setInputValue('');
+    }
 
-    // Set the app status to `loading` to show
-    // that the request to the LLM is in progress
+    // Set the abort controller and app status to `loading`
+    // to show that the request to the LLM is in progress
+    setAbortController(abortController);
     setStatus({
       id: 'loading',
     });
@@ -209,8 +216,10 @@ const AppProvider: FunctionComponent<Props> = ({ children }): ReactElement<Props
         inputValue: inputValue,
         mancMode: mancMode,
         messages: messages,
+        showCvModal: showCvModal,
         setInputValue: setInputValue,
         setMancMode: setMancMode,
+        setShowCvModal: setShowCvModal,
         sendMessage: sendMessage,
         abortRequest: abortRequest,
         clearChat: clearChat,

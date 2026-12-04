@@ -7,6 +7,9 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   productionBrowserSourceMaps: true,
+  serverExternalPackages: [
+    'pdfmake',
+  ],
   turbopack: {
     rules: {
       // Allows `.md` Markdown files

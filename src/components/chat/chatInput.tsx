@@ -93,7 +93,7 @@ const ChatInput: FunctionComponent<Props> = (props): ReactElement<Props> => {
                 disabled:text-content-secondary
                 disabled:bg-disabled
               `}
-              onClick={onSend}
+              onClick={() => onSend()}
               disabled={value.trim() === ''}
             >
               <ArrowUp size={20} />

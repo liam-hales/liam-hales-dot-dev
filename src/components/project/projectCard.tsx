@@ -70,7 +70,7 @@ const ProjectCard: FunctionComponent<Props> = ({ className, url }): ReactElement
                   </span>
                 </p>
               </div>
-              <p className=" text-content-primary text-sm">
+              <p className="text-content-primary text-sm">
                 {description}
               </p>
               <div className="flex flex-row items-center gap-x-4">

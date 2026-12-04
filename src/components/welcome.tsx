@@ -1,7 +1,7 @@
 'use client';
 
 import { FunctionComponent, ReactElement, useMemo, useState } from 'react';
-import { Logo } from './';
+import { WelcomePhoto } from './';
 import { suggestions } from '../constants';
 import { CircleSmall, ChevronLeft, ChevronRight } from 'lucide-react';
 import { BaseProps } from '../types';
@@ -50,10 +50,7 @@ const Welcome: FunctionComponent<Props> = ({ className, onSuggestion }): ReactEl
 
   return (
     <div className={`${className ?? ''} flex flex-col items-center sm:justify-center gap-y-10`}>
-      <Logo
-        className="w-14 shrink-0"
-        pathClassName="fill-accent stroke-accent [fill-opacity:0] stroke-[16] [stroke-linejoin:round] [stroke-linecap:round] [stroke-dasharray:1_1] [stroke-dashoffset:1] animate-draw-and-fill [animation-delay:200ms]"
-      />
+      <WelcomePhoto />
       <div className="flex flex-col items-center gap-y-2">
         <p className="text-content-primary text-[40px] text-center leading-10 enter-up delay-400">
           <span className="font-light">Alright,</span>

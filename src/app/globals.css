@@ -61,6 +61,9 @@
 
   --animate-spin: spin 400ms linear infinite;
   --animate-draw-and-fill: draw-and-fill 2800ms ease-in-out forwards;
+  --animate-logo-to-badge: logo-to-badge 700ms cubic-bezier(0.65, 0, 0.35, 1) both;
+  --animate-badge-pop: badge-pop 450ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  --animate-photo-reveal: photo-reveal 900ms cubic-bezier(0.65, 0, 0.35, 1) both;
 
   @keyframes draw-and-fill {
     0% {
@@ -77,6 +80,39 @@
       stroke-dashoffset: 0;
       stroke-opacity: 0;
       fill-opacity: 1;
+    }
+  }
+
+  @keyframes logo-to-badge {
+    from {
+      translate: 0 0;
+      scale: 1;
+      color: var(--color-accent);
+    }
+    to {
+      translate:
+        calc(50% + var(--badge-offset) - (var(--badge-size) / 2))
+        calc(50% + var(--badge-offset) - (var(--badge-size) / 2));
+      scale: var(--logo-scale);
+      color: white;
+    }
+  }
+
+  @keyframes badge-pop {
+    from {
+      scale: 0;
+    }
+    to {
+      scale: 1;
+    }
+  }
+
+  @keyframes photo-reveal {
+    from {
+      clip-path: circle(0% at 100% 100%);
+    }
+    to {
+      clip-path: circle(170% at 100% 100%);
     }
   }
 

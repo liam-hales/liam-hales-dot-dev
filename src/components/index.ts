@@ -5,6 +5,7 @@ import SocialLink from './socialLink';
 import ThemeToggle from './themeToggle';
 import ThemeSync from './themeSync';
 import Welcome from './welcome';
+import WelcomePhoto from './welcomePhoto';
 import Loader from './common/loader';
 import Toggle from './common/toggle';
 import MarkdownBlock from './common/markdownBlock';
@@ -33,6 +34,7 @@ export {
   ThemeToggle,
   ThemeSync,
   Welcome,
+  WelcomePhoto,
   Loader,
   Toggle,
   MarkdownBlock,

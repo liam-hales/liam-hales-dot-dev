@@ -49,7 +49,7 @@ const Welcome: FunctionComponent<Props> = ({ className, onSuggestion }): ReactEl
   }, [page, isLargeScreen]);
 
   return (
-    <div className={`${className ?? ''} flex flex-col items-center sm:justify-center gap-y-10`}>
+    <div className={`${className ?? ''} flex flex-col items-center gap-y-10`}>
       <WelcomePhoto />
       <div className="flex flex-col items-center gap-y-2">
         <p className="text-content-primary text-[40px] text-center leading-10 enter-up delay-400">

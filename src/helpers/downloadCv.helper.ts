@@ -1,6 +1,6 @@
 import { buildPdf } from './';
 import { cvFormats } from '../constants';
-import cvMarkdown from '../cv.md';
+import { cvContent } from '../content';
 
 /**
  * Describes a format the
@@ -18,8 +18,8 @@ const downloadCv = async (format: Format): Promise<void> => {
   // Build the file download URL
   // based on the file format
   const url = (format === 'pdf')
-    ? await buildPdf(cvMarkdown)
-    : `data:text/markdown;charset=utf-8,${encodeURIComponent(cvMarkdown)}`;
+    ? await buildPdf(cvContent)
+    : `data:text/markdown;charset=utf-8,${encodeURIComponent(cvContent)}`;
 
   // Create a temporary link to the
   // file so it can be downloaded

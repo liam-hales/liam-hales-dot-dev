@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { opportunitiesContent } from '../../content';
 import dedent from 'dedent';
-import content from './getOpportunities.content.md';
 
 /**
  * The `getOpportunities` tool used to fetch Liam's stance on new roles — what he values,
@@ -21,7 +21,7 @@ const getOpportunitiesTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return opportunitiesContent;
   },
 });
 

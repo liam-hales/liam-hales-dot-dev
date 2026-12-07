@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { contactContent } from '../../content';
 import dedent from 'dedent';
-import content from './getContact.content.md';
 
 /**
  * The `getContact` tool used to fetch Liam's contact info — his GitHub,
@@ -21,7 +21,7 @@ const getContactTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return contactContent;
   },
 });
 

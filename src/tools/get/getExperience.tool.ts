@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { experienceContent } from '../../content';
 import dedent from 'dedent';
-import content from './getExperience.content.md';
 
 /**
  * The `getExperience` tool used to fetch Liam's experience — a breakdown of his professional career,
@@ -21,7 +21,7 @@ const getExperienceTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return experienceContent;
   },
 });
 

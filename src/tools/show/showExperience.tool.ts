@@ -1,5 +1,5 @@
 import { tool } from 'ai';
-import { experienceSchema } from '../../../schemas';
+import { experienceSchema } from '../../schemas';
 import dedent from 'dedent';
 
 /**

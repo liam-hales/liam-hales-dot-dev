@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { workflowContent } from '../../content';
 import dedent from 'dedent';
-import content from './getWorkflow.content.md';
 
 /**
  * The `getWorkflow` tool used to fetch how Liam approaches his day-to-day work as a
@@ -21,7 +21,7 @@ const getWorkflowTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return workflowContent;
   },
 });
 

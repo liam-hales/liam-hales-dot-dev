@@ -1,5 +1,5 @@
 import { tool } from 'ai';
-import { projectsSchema } from '../../../schemas';
+import { projectsSchema } from '../../schemas';
 import dedent from 'dedent';
 
 /**

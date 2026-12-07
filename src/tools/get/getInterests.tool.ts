@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { interestsContent } from '../../content';
 import dedent from 'dedent';
-import content from './getInterests.content.md';
 
 /**
  * The `getInterests` tool used to fetch Liam's interests and hobbies — what he gets up to
@@ -21,7 +21,7 @@ const getInterestsTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return interestsContent;
   },
 });
 

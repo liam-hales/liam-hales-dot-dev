@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { skillsContent } from '../../content';
 import dedent from 'dedent';
-import content from './getSkills.content.md';
 
 /**
  * The `getSkills` tool used to fetch Liam's technical skills — the languages,
@@ -21,7 +21,7 @@ const getSkillsTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return skillsContent;
   },
 });
 

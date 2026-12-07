@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { personaContent } from '../../content';
 import dedent from 'dedent';
-import content from './getPersona.content.md';
 
 /**
  * The `getPersona` tool used to fetch the Liam Hales persona — a high-level
@@ -21,7 +21,7 @@ const getPersonaTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return personaContent;
   },
 });
 

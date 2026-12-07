@@ -1,11 +1,11 @@
-import { getPersonaTool } from './persona';
-import { getContactTool } from './contact';
-import { getSkillsTool } from './skills';
-import { getWorkflowTool } from './workflow';
-import { getOpportunitiesTool } from './opportunities';
-import { getExperienceTool } from './experience';
-import { getInterestsTool } from './interests';
-import { getProjectsTool } from './projects';
+import getPersonaTool from './getPersona.tool';
+import getContactTool from './getContact.tool';
+import getSkillsTool from './getSkills.tool';
+import getWorkflowTool from './getWorkflow.tool';
+import getOpportunitiesTool from './getOpportunities.tool';
+import getExperienceTool from './getExperience.tool';
+import getInterestsTool from './getInterests.tool';
+import getProjectsTool from './getProjects.tool';
 
 /**
  * Describes all the `get` tools that can be used

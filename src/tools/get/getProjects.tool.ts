@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
+import { projectsContent } from '../../content';
 import dedent from 'dedent';
-import content from './getProjects.content.md';
 
 /**
  * The `getProjects` tool used to fetch the projects Liam has built — each with a name,
@@ -21,7 +21,7 @@ const getProjectsTool = tool({
   execute: (): string => {
     // Return the Markdown
     // content for the tool
-    return content;
+    return projectsContent;
   },
 });
 

@@ -1,5 +1,5 @@
-import { showExperienceTool } from './experience';
-import { showProjectsTool } from './projects';
+import showExperienceTool from './showExperience.tool';
+import showProjectsTool from './showProjects.tool';
 
 /**
  * Describes all the `show` tools that can be used by

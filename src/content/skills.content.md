@@ -19,7 +19,6 @@ The skills he uses on a day-to-day basis:
 - Tailwind CSS — https://tailwindcss.com
 - MongoDB — https://mongodb.com
 - MySQL — https://mysql.com
-- Git — https://git-scm.com
 
 
 ## All Skills
@@ -27,15 +26,12 @@ The skills he uses on a day-to-day basis:
 The full list of skills, including everything above plus additional
 languages, tools and technologies he has worked with, grouped by area:
 
-### Languages & data formats
+### Languages
 
 - TypeScript — https://typescriptlang.org
 - JavaScript — https://javascript.com
-- HTML — https://html.com
-- CSS — https://developer.mozilla.org/en-US/docs/Web/CSS
 - Swift — https://developer.apple.com/swift
 - Python — https://python.org
-- JSON — https://www.json.org
 
 ### Runtimes, Frameworks & Libraries
 
@@ -82,11 +78,5 @@ languages, tools and technologies he has worked with, grouped by area:
 
 ### Workflow
 
-- Git — https://git-scm.com
 - Yarn — https://yarnpkg.com
 - Azure DevOps — https://azure.microsoft.com/en-us/products/devops
-- Jira — https://atlassian.com/software/jira
-
-### Hardware
-
-- Raspberry Pi — https://www.raspberrypi.org

@@ -37,14 +37,14 @@ lead or management role.
 
 ## Skills
 
-- **Languages & data formats —** TypeScript, JavaScript, HTML, CSS, Swift, Python, JSON
+- **Languages —** TypeScript, JavaScript, Swift, Python
 - **Runtimes, frameworks & libraries —** Node.js, React, Next.js, NestJS, Tailwind CSS, Jest, Vitest, SwiftUI, TypeORM
 - **APIs & protocols —** REST, GraphQL, MCP
 - **AI —** Claude, GitHub Copilot, OpenRouter, AI SDK, Skills.sh
 - **Databases —** MongoDB, MySQL, PostgreSQL
 - **Cloud platforms —** Vercel, AWS, Azure
 - **Editors & IDEs —** VS Code, WebStorm
-- **Workflow —** Git, Yarn, Azure DevOps, Jira
+- **Workflow —** Yarn, Azure DevOps
 
 
 ## Current role

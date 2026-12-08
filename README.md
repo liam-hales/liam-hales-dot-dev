@@ -20,21 +20,21 @@ To get up and running with local development you must follow all the steps in th
 Follow the steps below to install Node.js using [`nvm`] (Node Version Manager)
 
 1. Download and install [`nvm`]
-2. Install and use Node.js `>= v26.13`
+2. Install and use Node.js `>= v26.14`
 
 ```sh
-$ nvm install 26.13
-$ nvm use 26.13
+$ nvm install 26.14
+$ nvm use 26.14
 ```
 
-3. Verify you are running a version of Node.js `>= v26.13`
+3. Verify you are running a version of Node.js `>= v26.14`
 
 ```sh
 $ node --version
-v26.13.0
+v26.14.0
 
 $ npm --version
-v11.20.0
+v11.21.3
 ```
 
 Check out their official [installation guide](https://nodejs.org/en/download) for more info.
@@ -49,7 +49,7 @@ Check out their official [installation guide](https://nodejs.org/en/download) fo
 
 ```sh
 $ yarn --version
-v4.18.1
+v4.19.0
 ```
 
 > 📝 _**NOTE** — The current version of Yarn should match the `packageManager` version in the [`package.json`](/package.json)_

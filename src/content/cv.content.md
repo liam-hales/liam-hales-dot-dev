@@ -8,6 +8,8 @@ Senior Software Engineer · Manchester, UK
 
 > _This is the traditional document version of my CV, visit my website for a better experience — [liamhales.dev](https://liamhales.dev)_
 
+> _Add my skill to your AI agent using the [Skills CLI](https://www.skills.sh/docs/cli) — `npx skills add liamhales.dev`_
+
 ## Profile
 
 ### About me

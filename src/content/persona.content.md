@@ -28,7 +28,7 @@ where he's based, and the kind of engineer he is.
 
 ## Core Values
 
-- Craft and code quality — would rather do something properly than introduce tech dept
+- Craft and code quality — would rather do something properly than introduce tech debt
 - Learning and growing — always up for learning new technologies
 - Team culture — believes a team has to get along to do its best work
 - Mentoring — enjoys mentoring junior and mid-level developers and helping them grow

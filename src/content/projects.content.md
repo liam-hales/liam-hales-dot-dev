@@ -7,7 +7,7 @@ of details about it such as the tech stack and notable features.
 ## My Website
 
 This very website — Liam's personal site, built as an AI chat that responds as Liam himself in the
-first person. Rather than static pages, visitors chat with an LLM that  answers questions about Liam,
+first person. Rather than static pages, visitors chat with an LLM that answers questions about Liam,
 grounded entirely in data returned from tools.
 
 _May 2026 — Present_

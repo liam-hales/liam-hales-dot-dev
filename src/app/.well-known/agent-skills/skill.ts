@@ -56,4 +56,4 @@ export const content =
     opportunitiesContent,
   ]
     .map((section) => section.trim())
-    .join('\n\n');
+    .join('\n\n---\n\n');

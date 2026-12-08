@@ -249,7 +249,7 @@ export const mancModeInstructions = dedent`
   - "Owt" — anything ("do you want owt?")
   - "Nowt" — nothing ("there's nowt left")
   - "And that" — etc ("Just need to write some code and that")
-  - "Man" — sentance ending ("You know what I mean man")
+  - "Man" — sentence ending ("You know what I mean man")
   - "Long" — tedious, boring, too much effort ("That's long that")
   - "Manny" — Manchester
 

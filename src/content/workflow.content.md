@@ -22,7 +22,7 @@ deep work, PR culture, and AI usage.
 - A task named "WIP" with no description is the opposite of how he works
 
 
-# Communication
+## Communication
 
 - Microsoft Teams is the primary tool for day-to-day team interaction
 - Acts as an informal knowledge-sharer — surfaces useful findings to the team rather than keeping them to himself
@@ -39,7 +39,7 @@ deep work, PR culture, and AI usage.
 ## Raising PRs
 
 - Keeps PR descriptions deliberately brief — the code and the diff should speak for themselves
-- This is intentional —PRs carry context in the commits, whereas tasks need explicit descriptions for team visibility
+- This is intentional — PRs carry context in the commits, whereas tasks need explicit descriptions for team visibility
 
 
 ## AI Workflow
@@ -68,7 +68,6 @@ the ones by Matt Pocock which can be found on his [GitHub repo](https://github.c
 
 > Building his own skills on top of Matt's is deliberate — the generic skills handle the thinking,
 > his wrappers handle the parts specific to how his team works, so the boring steps never get skipped.
-
 
 ### Local vs Cloud Agents
 

@@ -6,8 +6,7 @@ Senior Software Engineer · Manchester, UK
 - GitHub — https://github.com/liam-hales
 - LinkedIn — https://linkedin.com/in/liam-hales
 
->_This is the traditional document version of my CV, visit my website for a better experience — [liamhales.dev](https://liamhales.dev)_
-
+> _This is the traditional document version of my CV, visit my website for a better experience — [liamhales.dev](https://liamhales.dev)_
 
 ## Profile
 

@@ -27,8 +27,8 @@ const isMarkedToken = (token: Token): token is MarkedToken => {
 };
 
 /**
- * Used to convert inline Markdown tokens, such
- * as bold, italic and link text, to PDF text
+ * Used to convert inline Markdown tokens, such as
+ * bold, italic, link and code text, to PDF text
  *
  * @param tokens The inline Markdown tokens
  * @param format The formatting to apply to the text
@@ -58,6 +58,16 @@ const toText = (tokens: Token[], format: TextFormat = {}): ContentText[] => {
             link: token.href,
             color: '#a9583e',
           });
+
+        case 'codespan':
+          // Render code, such as a command, in a mono font
+          // and keep it upright even inside italic text
+          return {
+            ...format,
+            text: token.text,
+            font: 'courier',
+            italics: false,
+          };
 
         case 'text':
           // Markdown treats single line breaks in
@@ -163,9 +173,9 @@ const toContent = (tokens: Token[]): Content[] => {
  * @returns The PDF data URL
  */
 const buildPdf = async (markdown: string): Promise<string> => {
-  // Only allow the standard Helvetica fonts to be loaded,
-  // blocking access to any other local files or URLs
-  pdfMake.setLocalAccessPolicy((path) => path.startsWith('Helvetica'));
+  // Only allow the standard Helvetica and Courier fonts to
+  // be loaded, blocking access to any other local files or URLs
+  pdfMake.setLocalAccessPolicy((path) => path.startsWith('Helvetica') || path.startsWith('Courier'));
   pdfMake.setUrlAccessPolicy(() => false);
 
   // Use the standard PDF fonts, which every PDF
@@ -177,12 +187,21 @@ const buildPdf = async (markdown: string): Promise<string> => {
       italics: 'Helvetica-Oblique',
       bolditalics: 'Helvetica-BoldOblique',
     },
+    courier: {
+      normal: 'Courier',
+      bold: 'Courier-Bold',
+      italics: 'Courier-Oblique',
+      bolditalics: 'Courier-BoldOblique',
+    },
   });
 
   // Lay out the Markdown content
   // using the PDF styles
   const pdf = pdfMake.createPdf({
     content: toContent(marked.lexer(markdown)),
+    // Use a smaller margin at the top and bottom of
+    // each page, so each section fits on fewer pages
+    pageMargins: [40, 30, 40, 30],
     defaultStyle: {
       font: 'helvetica',
       fontSize: 9.5,

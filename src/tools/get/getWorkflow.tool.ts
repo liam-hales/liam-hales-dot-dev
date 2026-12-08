@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getWorkflowTool = tool({
   type: 'function',
-  title: 'Workflow',
   description: dedent`
     Used to fetch how Liam approaches his day-to-day work as a senior software
     engineer — task management, deep work, PR culture, and AI usage.

@@ -8,7 +8,6 @@ import dedent from 'dedent';
  */
 const showExperienceTool = tool({
   type: 'function',
-  title: 'Show Experience',
   description: dedent`
     Used to display Liam's experience as a timeline — can include
     his current role and/or any of his previous roles.

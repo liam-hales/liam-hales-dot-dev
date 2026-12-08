@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getExperienceTool = tool({
   type: 'function',
-  title: 'Experience',
   description: dedent`
     Used to fetch Liam's experience — a breakdown of his professional career, the roles he's
     worked in, what he worked on, and the certifications he's earned along the way.

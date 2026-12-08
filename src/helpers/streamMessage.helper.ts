@@ -21,9 +21,9 @@ const streamMessage = async ({ messages, mancMode = false }: StreamMessageOption
     credentialProvider: fromNodeProviderChain(),
   });
 
-  // Generate the full system prompt using
-  // the model and option instructions
-  const systemPrompt =
+  // Generate the full instructions text
+  // using the model and option instructions
+  const instructions =
     [
       modelInstructions,
       ...(mancMode === true) ? [mancModeInstructions] : [],
@@ -34,7 +34,7 @@ const streamMessage = async ({ messages, mancMode = false }: StreamMessageOption
   // history to the LLM and stream its response
   const result = streamText({
     model: provider(modelId),
-    system: systemPrompt,
+    instructions: instructions,
     tools: tools,
     messages: messages,
     stopWhen: stepCountIs(10),

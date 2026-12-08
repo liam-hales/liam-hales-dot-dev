@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getContactTool = tool({
   type: 'function',
-  title: 'Contact',
   description: dedent`
     Used to fetch Liam's contact info — his GitHub, LinkedIn
     and how to get in touch with him.

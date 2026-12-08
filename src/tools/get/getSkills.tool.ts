@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getSkillsTool = tool({
   type: 'function',
-  title: 'Skills',
   description: dedent`
     Used to fetch Liam's technical skills — the languages, frameworks, tools and technologies
     he works with, including his core day-to-day skills and the full skill set.

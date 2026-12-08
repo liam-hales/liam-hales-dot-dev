@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getOpportunitiesTool = tool({
   type: 'function',
-  title: 'Opportunities',
   description: dedent`
     Used to fetch Liam's stance on new roles — what he values, what would tempt
     him to move, and how he prefers to be approached.

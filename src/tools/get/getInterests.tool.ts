@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getInterestsTool = tool({
   type: 'function',
-  title: 'Interests',
   description: dedent`
     Used to fetch Liam's interests and hobbies — what he gets up to outside of work,
     from side projects and gaming, to his smart home setup and home DIY.

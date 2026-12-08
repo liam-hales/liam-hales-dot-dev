@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getPersonaTool = tool({
   type: 'function',
-  title: 'Persona',
   description: dedent`
     Used to fetch the Liam Hales persona — a high-level overview of who he is, his background,
     where he's based, and the kind of engineer he is.

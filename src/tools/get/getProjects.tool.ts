@@ -9,7 +9,6 @@ import dedent from 'dedent';
  */
 const getProjectsTool = tool({
   type: 'function',
-  title: 'Projects',
   description: dedent`
     Used to fetch the projects Liam has built — each with a name, description,
     GitHub link and a list of details about said project.

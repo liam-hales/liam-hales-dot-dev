@@ -8,7 +8,6 @@ import dedent from 'dedent';
  */
 const showProjectsTool = tool({
   type: 'function',
-  title: 'Show Projects',
   description: dedent`
     Used to display the projects Liam has built — can include
     a single project or multiple

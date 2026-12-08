@@ -74,14 +74,11 @@ const App: FunctionComponent = (): ReactElement => {
         </div>
         <div
           ref={scrollRef}
-          className="w-full h-full max-w-185 flex flex-col items-center no-scrollbar overflow-y-auto overflow-x-hidden touch-pan-y px-3 pt-10 pb-8"
+          className="w-full h-full max-w-185 flex flex-col items-center no-scrollbar overflow-y-auto overflow-x-hidden touch-pan-y px-3 pt-10 pb-6"
         >
           {
             (messages.length === 0) && (
-              <Welcome
-                className="sm:my-auto"
-                onSuggestion={setInputValue}
-              />
+              <Welcome className="sm:my-auto" />
             )
           }
           <div className="w-full flex flex-col items-center gap-y-6 px-3">

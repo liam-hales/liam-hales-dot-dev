@@ -6,6 +6,7 @@ import ThemeToggle from './themeToggle';
 import ThemeSync from './themeSync';
 import Welcome from './welcome/welcome';
 import WelcomePhoto from './welcome/welcomePhoto';
+import WelcomeSkill from './welcome/welcomeSkill';
 import Loader from './common/loader';
 import Toggle from './common/toggle';
 import MarkdownBlock from './common/markdownBlock';
@@ -35,6 +36,7 @@ export {
   ThemeSync,
   Welcome,
   WelcomePhoto,
+  WelcomeSkill,
   Loader,
   Toggle,
   MarkdownBlock,

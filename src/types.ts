@@ -1,6 +1,7 @@
 import { Ref } from 'react';
 import { InferUIMessageChunk, InferUITools, TextUIPart, ReasoningUIPart, ToolUIPart, UIDataTypes, UIMessage, ModelMessage } from 'ai';
 import type { tools } from './tools';
+import type { cvFormats } from './constants';
 
 /**
  * Describes all tools that
@@ -46,6 +47,12 @@ export interface ErrorStatus {
   readonly id: 'error';
   readonly error: Error;
 }
+
+/**
+ * Describes a format the
+ * CV can be downloaded in
+ */
+export type CVFormat = (typeof cvFormats)[number]['extension'];
 
 /**
  * The props that all component

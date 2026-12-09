@@ -1,7 +1,9 @@
-import { FunctionComponent, ReactElement } from 'react';
+'use client';
+
+import { FunctionComponent, ReactElement, useState } from 'react';
 import { MenuItem } from '@headlessui/react';
-import { ChevronDown, Download, FileDown } from 'lucide-react';
-import { BaseProps } from '../../types';
+import { ChevronDown, Download, FileDown, LoaderCircle } from 'lucide-react';
+import { BaseProps, CVFormat } from '../../types';
 import { cvFormats } from '../../constants';
 import { downloadCv } from '../../helpers';
 import { Menu } from '../';
@@ -19,18 +21,55 @@ type Props = BaseProps;
  * @returns The `CvFormatsMenu` component
  */
 const CvFormatsMenu: FunctionComponent<Props> = ({ className }): ReactElement<Props> => {
+  const [isLoading, setIsLoading] = useState<boolean>(false);
+
+  /**
+   * Used to download the CV in the given format, showing
+   * the loading state while the file is being built
+   *
+   * @param format The CV file format
+   */
+  const _onDownload = async (format: CVFormat): Promise<void> => {
+    setIsLoading(true);
+
+    try {
+      await downloadCv(format);
+    }
+    finally {
+      // Always reset the loading state so the
+      // button can't get stuck in a disabled state
+      setIsLoading(false);
+    }
+  };
+
   return (
     <Menu
       className="min-w-52 z-50 outline-none"
       anchor="top end"
+      isDisabled={isLoading}
       button={(
-        <button className={`${className ?? ''} flex flex-row items-center justify-center gap-x-2.5 bg-surface-mid hover:bg-hover border border-solid border-outline rounded-xl cursor-pointer px-4 py-3`}>
-          <FileDown
-            className="text-content-secondary"
-            size={18}
-          />
+        <button className={`${className ?? ''} flex flex-row items-center justify-center gap-x-2.5 bg-surface-mid enabled:hover:bg-hover border border-solid border-outline rounded-xl cursor-pointer disabled:cursor-wait px-4 py-3`}>
+          {
+            (isLoading === true)
+              ? (
+                  <LoaderCircle
+                    className="text-content-secondary animate-spin"
+                    size={18}
+                  />
+                )
+              : (
+                  <FileDown
+                    className="text-content-secondary"
+                    size={18}
+                  />
+                )
+          }
           <span className="text-content-primary pt-0.5">
-            Download the boring version
+            {
+              (isLoading === true)
+                ? 'Preparing download...'
+                : 'Download the boring version'
+            }
           </span>
           <ChevronDown
             className="text-content-secondary"
@@ -51,7 +90,7 @@ const CvFormatsMenu: FunctionComponent<Props> = ({ className }): ReactElement<Pr
               <MenuItem key={`cv-formats-menu-item-${extension}`}>
                 <button
                   className="w-full flex flex-row items-center justify-between gap-x-3 px-3 py-2 hover:bg-hover data-focus:bg-hover rounded-lg cursor-pointer hover-lift"
-                  onClick={() => downloadCv(extension)}
+                  onClick={() => _onDownload(extension)}
                 >
                   <span className="flex flex-row items-center gap-x-3">
                     <Download

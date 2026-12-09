@@ -1,12 +1,6 @@
 import { buildPdf } from './';
-import { cvFormats } from '../constants';
 import { cvContent } from '../content';
-
-/**
- * Describes a format the
- * CV can be downloaded in
- */
-export type Format = (typeof cvFormats)[number]['extension'];
+import { CVFormat } from '../types';
 
 /**
  * Used to download the CV in a given format
@@ -14,7 +8,7 @@ export type Format = (typeof cvFormats)[number]['extension'];
  *
  * @param format The CV file format
  */
-const downloadCv = async (format: Format): Promise<void> => {
+const downloadCv = async (format: CVFormat): Promise<void> => {
   // Build the file download URL
   // based on the file format
   const url = (format === 'pdf')

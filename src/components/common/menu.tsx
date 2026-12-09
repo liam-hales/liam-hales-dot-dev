@@ -7,6 +7,7 @@ import { BaseProps } from '../../types';
  */
 interface Props extends BaseProps {
   readonly anchor?: MenuItemsProps['anchor'];
+  readonly isDisabled?: boolean;
   readonly button: ReactElement;
   readonly children: ReactNode;
 }
@@ -18,10 +19,13 @@ interface Props extends BaseProps {
  * @param props The component props
  * @returns The `Menu` component
  */
-const Menu: FunctionComponent<Props> = ({ className, anchor = 'top start', button, children }): ReactElement<Props> => {
+const Menu: FunctionComponent<Props> = ({ className, anchor = 'top start', isDisabled = false, button, children }): ReactElement<Props> => {
   return (
     <HeadlessMenu>
-      <MenuButton as={Fragment}>
+      <MenuButton
+        as={Fragment}
+        disabled={isDisabled}
+      >
         {button}
       </MenuButton>
       <MenuItems

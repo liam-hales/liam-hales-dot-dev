@@ -199,9 +199,6 @@ const buildPdf = async (markdown: string): Promise<string> => {
   // using the PDF styles
   const pdf = pdfMake.createPdf({
     content: toContent(marked.lexer(markdown)),
-    // Use a smaller margin at the top and bottom of
-    // each page, so each section fits on fewer pages
-    pageMargins: [40, 30, 40, 30],
     defaultStyle: {
       font: 'helvetica',
       fontSize: 9.5,

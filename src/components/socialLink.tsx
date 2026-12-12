@@ -9,6 +9,7 @@ import Link from 'next/link';
  */
 interface Props extends BaseProps {
   readonly platform: 'github' | 'linkedin';
+  readonly variant?: 'full' | 'icon';
 }
 
 /**
@@ -18,7 +19,7 @@ interface Props extends BaseProps {
  * @param props The component props
  * @returns The `SocialLink` component
  */
-const SocialLink: FunctionComponent<Props> = ({ className, platform }): ReactElement<Props> => {
+const SocialLink: FunctionComponent<Props> = ({ className, platform, variant = 'full' }): ReactElement<Props> => {
   // The map between the platform and
   // the link icon component to render
   const iconMap: Record<typeof platform, IconType> = {
@@ -40,18 +41,32 @@ const SocialLink: FunctionComponent<Props> = ({ className, platform }): ReactEle
     linkedin: 'https://linkedin.com/in/liam-hales',
   };
 
+  // The map between the variant and the padding
+  // class, keeping icon only links square
+  const paddingMap: Record<typeof variant, string> = {
+    full: 'px-3 py-1',
+    icon: 'p-2.5',
+  };
+
   const Icon = iconMap[platform];
   return (
     <Link
-      className={`${className ?? ''} flex flex-row items-center cursor-pointer gap-x-2 rounded-lg px-3 py-1 hover-lift hover:bg-hover`}
+      className={`
+        ${className ?? ''} flex flex-row items-center cursor-pointer gap-x-2 rounded-lg hover-lift hover:bg-hover
+        ${paddingMap[variant]}
+      `}
       href={urlMap[platform]}
       target="_blank"
       passHref={true}
     >
       <Icon size={16} />
-      <span className="text-content-primary text-[15px] pt-1">
-        {textMap[platform]}
-      </span>
+      {
+        (variant === 'full') && (
+          <span className="text-content-primary text-[15px] pt-1">
+            {textMap[platform]}
+          </span>
+        )
+      }
     </Link>
   );
 };

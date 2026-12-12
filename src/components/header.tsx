@@ -39,10 +39,26 @@ const Header: FunctionComponent<Props> = ({ className }): ReactElement<Props> =>
           )
         }
       </div>
-      <div className="flex flex-row items-center gap-x-4">
-        <SocialLink platform="github" />
-        <SocialLink platform="linkedin" />
-        <div className="block w-px h-5 bg-divider" />
+      <div className="flex flex-row items-center gap-x-0 sm:gap-x-4">
+        <div className="flex flex-row items-center gap-x-1 sm:gap-x-3">
+          <SocialLink
+            platform="github"
+            variant={
+              (isLargeScreen === true)
+                ? 'full'
+                : 'icon'
+            }
+          />
+          <SocialLink
+            platform="linkedin"
+            variant={
+              (isLargeScreen === true)
+                ? 'full'
+                : 'icon'
+            }
+          />
+        </div>
+        <div className="block w-px h-5 ml-3.5 sm:-ml-1 mr-6 sm:mr-2 bg-divider" />
         <button
           className="flex flex-row items-center cursor-pointer gap-x-2 bg-surface-mid border border-solid border-outline hover:bg-hover rounded-full px-3 py-1 hover-lift"
           aria-haspopup="dialog"

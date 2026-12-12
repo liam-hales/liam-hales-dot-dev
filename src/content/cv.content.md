@@ -27,7 +27,7 @@ spent most of my career at ANS Group, progressing from apprentice through to sen
 
 - **Craft and code quality —** would rather do something properly than introduce tech debt
 - **Learning and growing —** always up for learning new technologies
-- **Team culture —** a team has to get along to do its best work
+- **Team culture —** a team has to get along to do its best work, which I also look for when interviewing candidates
 - **Mentoring —** enjoy mentoring junior and mid-level developers and helping them grow
 
 ### Career direction
@@ -54,14 +54,15 @@ lead or management role.
 
 _Jul 2021 — Present · Manchester, UK · Remote_
 
-- Head-hunted back to ANS Group to build and maintain the entire backend for Glass, their real-time service management portal
+- Head-hunted back to ANS Group to build and maintain the entire backend for Glass, their real-time service portal
 - Glass is the front door to the business, giving customers a transparent, single view of all service transactions
-- Built an AI assistant proof of concept using LLMs hosted in Azure AI Foundry, prompt engineering and MCP servers for real-time data
-- Built a multi-agent AI system using Microsoft Semantic Kernel and Azure AI Foundry to retrieve real-time data and assist customers
-- Used GraphQL federation to scale each area of the backend independently, built for scale to support thousands of customers
+- Built an AI assistant proof of concept using Azure AI Foundry LLMs, prompt engineering and MCP servers for live data
+- Built a multi-agent AI system using Semantic Kernel and Azure AI Foundry to retrieve real-time data for customers
+- Used GraphQL federation to scale each area of the backend independently, supporting thousands of customers
 - Optimised performance with techniques like GraphQL DataLoader to batch SQL queries and keep latency low
-- Worked across multiple data sources (SQL, MongoDB, third-party APIs) and real-time data over GraphQL subscriptions (WebSockets)
+- Worked across SQL, MongoDB and third-party APIs, with real-time data over GraphQL subscriptions (WebSockets)
 - Collaborated closely with the UX and data teams on new features, and mentored junior and mid-level engineers
+- Conducted technical interviews to check candidates had the right experience and fit for the team
 
 
 ## Previous roles
@@ -75,6 +76,7 @@ _Sep 2020 — Jul 2021 · Manchester, UK · In office_
 - Took full ownership of the PayPal integration into the store checkout
 - Handled auth tokens and sessions on the front end for their PLT Marketplace app
 - Picked up and fixed half-finished contractor work, often under tight deadlines
+- Conducted technical interviews to check candidates had the right experience and fit for the team
 
 ### Senior Backend Software Engineer — ANS Group
 

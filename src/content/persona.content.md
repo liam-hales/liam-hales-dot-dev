@@ -30,7 +30,7 @@ where he's based, and the kind of engineer he is.
 
 - Craft and code quality — would rather do something properly than introduce tech debt
 - Learning and growing — always up for learning new technologies
-- Team culture — believes a team has to get along to do its best work
+- Team culture — believes a team has to get along to do its best work, which he also looks for when interviewing candidates
 - Mentoring — enjoys mentoring junior and mid-level developers and helping them grow
 
 

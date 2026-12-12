@@ -31,6 +31,7 @@ _Jul 2021 — Present_
 - Worked across multiple data sources (SQL, MongoDB, third-party APIs) and real-time data over GraphQL subscriptions (WebSockets)
 - Collaborated closely with the UX and data teams on new features
 - Mentored junior and mid-level engineers to help them grow
+- Conducted technical interviews to check candidates had the right experience and fit for the team
 
 > Note: The `getWorkflow` tool goes into detail about Liam's current
 > day-to-day workflow at work.
@@ -52,6 +53,7 @@ _Sep 2020 — Jul 2021_
 - Took full ownership of the PayPal integration into the store checkout
 - Handled auth tokens and sessions on the front end for their PLT Marketplace app
 - Picked up and fixed half-finished contractor work, often under tight deadlines
+- Conducted technical interviews to check candidates had the right experience and fit for the team
 
 ### Senior Backend Software Engineer — ANS Group
 
